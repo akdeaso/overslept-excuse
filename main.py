@@ -16,8 +16,8 @@ import os
 import re
 
 TEXT = (
-    "My toddler hid my phone in her toy oven at 6:12; "
-    "it beeped inside a plastic roast chicken until 8:30."
+    "My toddler hid my phone in her toy oven at 6:12, so my 6:30 "
+    "alarm roasted inside a plastic chicken until 8:30."
 )
 
 MAX_CHARS = 120
